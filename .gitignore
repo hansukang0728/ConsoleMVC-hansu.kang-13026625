@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.aps
+*.ncb
+*.suo
+*.sdf
+*.opensdf
+ipch/
+*.ipch
